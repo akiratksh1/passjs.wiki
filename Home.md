@@ -1,0 +1,1 @@
+Nesse html criei um gerador de senhas usando JS e css com uma logo cartunesca feita por mim. Com mais trabalho colocaria toda uma interface destacando a senha e tals, foi mais para um teste de minha capacidade mesmo.
